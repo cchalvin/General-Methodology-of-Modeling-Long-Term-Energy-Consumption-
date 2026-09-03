@@ -450,7 +450,7 @@ Group</h4>
 
 <div id="TOC">
 <ul>
-<li><a href="#abstract-and-introduction" id="toc-abstract-and-introduction"><span class="toc-section-number">1</span> 1. Abstract and Introduction</a>
+<li><a href="#abstract-and-introduction" id="toc-abstract-and-introduction"><span class="toc-section-number">1</span> Abstract and Introduction</a>
 <ul>
 <li><a href="#abstract" id="toc-abstract"><span class="toc-section-number">1.1</span> Abstract</a></li>
 <li><a href="#introduction-to-hong-kong-energy-dynamics" id="toc-introduction-to-hong-kong-energy-dynamics"><span class="toc-section-number">1.2</span> Introduction to Hong Kong Energy
@@ -458,7 +458,7 @@ Dynamics</a></li>
 <li><a href="#data-ingestion-exploratory-visualizations" id="toc-data-ingestion-exploratory-visualizations"><span class="toc-section-number">1.3</span> Data Ingestion &amp; Exploratory
 Visualizations</a></li>
 </ul></li>
-<li><a href="#mathematical-assumptions-formulations-of-model" id="toc-mathematical-assumptions-formulations-of-model"><span class="toc-section-number">2</span> 2. Mathematical Assumptions &amp;
+<li><a href="#mathematical-assumptions-formulations-of-model" id="toc-mathematical-assumptions-formulations-of-model"><span class="toc-section-number">2</span> Mathematical Assumptions &amp;
 Formulations of Model</a>
 <ul>
 <li><a href="#comprehensive-model-formulation" id="toc-comprehensive-model-formulation"><span class="toc-section-number">2.1</span> Comprehensive Model
@@ -479,8 +479,8 @@ Summary</a></li>
 <li><a href="#model-evaluation-metrics-and-diagnostics" id="toc-model-evaluation-metrics-and-diagnostics"><span class="toc-section-number">2.3</span> Model Evaluation Metrics and
 Diagnostics</a></li>
 </ul></li>
-<li><a href="#data-cleaning-and-model-fitting-on-actual-hong-kong-energy-consumption" id="toc-data-cleaning-and-model-fitting-on-actual-hong-kong-energy-consumption"><span class="toc-section-number">3</span> 3. Data Cleaning and Model Fitting
-on Actual Hong Kong Energy Consumption</a>
+<li><a href="#data-cleaning-and-model-fitting-on-actual-hong-kong-energy-consumption" id="toc-data-cleaning-and-model-fitting-on-actual-hong-kong-energy-consumption"><span class="toc-section-number">3</span> Data Cleaning and Model Fitting on
+Actual Hong Kong Energy Consumption</a>
 <ul>
 <li><a href="#subroutines-diagnostic-utilities" id="toc-subroutines-diagnostic-utilities"><span class="toc-section-number">3.1</span> Subroutines &amp; Diagnostic
 Utilities</a></li>
@@ -489,26 +489,47 @@ Utilities</a></li>
 <li><a href="#pipeline-execution-multi-sector-model-fitting" id="toc-pipeline-execution-multi-sector-model-fitting"><span class="toc-section-number">3.3</span> Pipeline Execution &amp;
 Multi-Sector Model Fitting</a></li>
 </ul></li>
-<li><a href="#model-limitations" id="toc-model-limitations"><span class="toc-section-number">4</span> 4. Model Limitations</a></li>
-<li><a href="#trend-remodeling-and-predictive-forecasting" id="toc-trend-remodeling-and-predictive-forecasting"><span class="toc-section-number">5</span> 5. Trend Remodeling and Predictive
+<li><a href="#model-performance-review" id="toc-model-performance-review"><span class="toc-section-number">4</span> Model Performance Review</a>
+<ul>
+<li><a href="#basis-function-general-and-grouped-features" id="toc-basis-function-general-and-grouped-features"><span class="toc-section-number">4.1</span> Basis function general and grouped
+features</a></li>
+<li><a href="#non-linear-trend-general-and-grouped-features" id="toc-non-linear-trend-general-and-grouped-features"><span class="toc-section-number">4.2</span> Non-linear trend general and
+grouped features</a></li>
+<li><a href="#model-analysis-of-electricity-town-gas-residual" id="toc-model-analysis-of-electricity-town-gas-residual"><span class="toc-section-number">4.3</span> Model Analysis of Electricity
+&amp; Town Gas Residual</a>
+<ul>
+<li><a href="#goodness-of-fit-and-explanatory-power-r2" id="toc-goodness-of-fit-and-explanatory-power-r2"><span class="toc-section-number">4.3.1</span> Goodness-of-Fit and Explanatory
+Power (<span class="math inline">\(R^2\)</span>)</a></li>
+<li><a href="#normality-and-residual-density-distributions" id="toc-normality-and-residual-density-distributions"><span class="toc-section-number">4.3.2</span> Normality and Residual Density
+Distributions</a></li>
+<li><a href="#temporal-scatter-variance-stability-and-structural-shocks" id="toc-temporal-scatter-variance-stability-and-structural-shocks"><span class="toc-section-number">4.3.3</span> Temporal Scatter, Variance
+Stability, and Structural Shocks</a></li>
+<li><a href="#autocorrelation-structure-and-residual-pre-whitening" id="toc-autocorrelation-structure-and-residual-pre-whitening"><span class="toc-section-number">4.3.4</span> Autocorrelation Structure and
+Residual Pre-Whitening</a></li>
+<li><a href="#mechanics-and-theoretical-effects-of-baseline-vs.-sarima-models" id="toc-mechanics-and-theoretical-effects-of-baseline-vs.-sarima-models"><span class="toc-section-number">4.3.5</span> Mechanics and Theoretical
+Effects of Baseline vs. SARIMA Models</a></li>
+</ul></li>
+</ul></li>
+<li><a href="#model-limitations" id="toc-model-limitations"><span class="toc-section-number">5</span> Model Limitations</a></li>
+<li><a href="#trend-remodeling-and-predictive-forecasting" id="toc-trend-remodeling-and-predictive-forecasting"><span class="toc-section-number">6</span> Trend Remodeling and Predictive
 Forecasting</a>
 <ul>
-<li><a href="#holts-linear-exponential-smoothing-for-non-parametric-trend-extrapolation" id="toc-holts-linear-exponential-smoothing-for-non-parametric-trend-extrapolation"><span class="toc-section-number">5.1</span> Holt’s Linear Exponential
+<li><a href="#holts-linear-exponential-smoothing-for-non-parametric-trend-extrapolation" id="toc-holts-linear-exponential-smoothing-for-non-parametric-trend-extrapolation"><span class="toc-section-number">6.1</span> Holt’s Linear Exponential
 Smoothing for Non-Parametric Trend Extrapolation</a></li>
-<li><a href="#analytic-predictive-variance-decomposition-lognormal-quantile-bounds" id="toc-analytic-predictive-variance-decomposition-lognormal-quantile-bounds"><span class="toc-section-number">5.2</span> Analytic Predictive Variance
-Decomposition &amp; Lognormal Quantile Bounds</a>
+<li><a href="#analytic-predictive-variance-decomposition-log-normal-quantile-bounds" id="toc-analytic-predictive-variance-decomposition-log-normal-quantile-bounds"><span class="toc-section-number">6.2</span> Analytic Predictive Variance
+Decomposition &amp; Log-normal Quantile Bounds</a>
 <ul>
-<li><a href="#lognormal-transformation-to-original-scale" id="toc-lognormal-transformation-to-original-scale"><span class="toc-section-number">5.2.1</span> Lognormal Transformation to
+<li><a href="#log-normal-transformation-to-original-scale" id="toc-log-normal-transformation-to-original-scale"><span class="toc-section-number">6.2.1</span> Log-normal Transformation to
 Original Scale</a></li>
 </ul></li>
-<li><a href="#forecasting-result-for-hong-kong-energy" id="toc-forecasting-result-for-hong-kong-energy"><span class="toc-section-number">5.3</span> Forecasting Result for Hong Kong
+<li><a href="#forecasting-result-for-hong-kong-energy" id="toc-forecasting-result-for-hong-kong-energy"><span class="toc-section-number">6.3</span> Forecasting Result for Hong Kong
 Energy</a></li>
 </ul></li>
 </ul>
 </div>
 
 <div id="abstract-and-introduction" class="section level1" number="1">
-<h1><span class="header-section-number">1</span> 1. Abstract and
+<h1><span class="header-section-number">1</span> Abstract and
 Introduction</h1>
 <div id="abstract" class="section level2" number="1.1">
 <h2><span class="header-section-number">1.1</span> Abstract</h2>
@@ -728,7 +749,7 @@ Exploratory Visualizations</h2>
 </div>
 </div>
 <div id="mathematical-assumptions-formulations-of-model" class="section level1" number="2">
-<h1><span class="header-section-number">2</span> 2. Mathematical
+<h1><span class="header-section-number">2</span> Mathematical
 Assumptions &amp; Formulations of Model</h1>
 <div id="comprehensive-model-formulation" class="section level2" number="2.1">
 <h2><span class="header-section-number">2.1</span> Comprehensive Model
@@ -1030,8 +1051,8 @@ e^{Period\hat{\beta}_{\text{trend}}}\)</span>).</td>
 </div>
 </div>
 <div id="data-cleaning-and-model-fitting-on-actual-hong-kong-energy-consumption" class="section level1" number="3">
-<h1><span class="header-section-number">3</span> 3. Data Cleaning and
-Model Fitting on Actual Hong Kong Energy Consumption</h1>
+<h1><span class="header-section-number">3</span> Data Cleaning and Model
+Fitting on Actual Hong Kong Energy Consumption</h1>
 <p>The modular R code implementation of the structural modeling engine
 is detailed below, separated into subroutines, core fitting mechanics,
 execution loops, and tidy output formatting.</p>
@@ -1912,9 +1933,260 @@ Diagnostic Utilities</h2>
 <hr />
 </div>
 </div>
-<div id="model-limitations" class="section level1" number="4">
-<h1><span class="header-section-number">4</span> 4. Model
-Limitations</h1>
+<div id="model-performance-review" class="section level1" number="4">
+<h1><span class="header-section-number">4</span> Model Performance
+Review</h1>
+<div id="basis-function-general-and-grouped-features" class="section level2" number="4.1">
+<h2><span class="header-section-number">4.1</span> Basis function
+general and grouped features</h2>
+<p><strong>General Structural Features</strong></p>
+<p>Across all eight sectors, the <span class="math inline">\(K =
+4\)</span> periodic wavelet basis decomposition captures intra-annual
+non-linear seasonal variations while maintaining parsimony.</p>
+<ul>
+<li><p><strong>Parsimony and Concentration:</strong> Panel 3 displays
+rapid decay in the sorted OLS coefficient proportions (<span class="math inline">\(\vert{}\hat{\beta}_j\vert{} / \sum_k
+\vert{}\hat{\beta}_k\vert{}\)</span>). For most sectors, the cumulative
+magnitude threshold (<span class="math inline">\(k_{\text{opt}}\)</span>, indicated by the vertical
+dashed line) is achieved with only 2 to 3 active wavelets. This
+demonstrates effective dimensionality reduction and minimal over-fitting
+risk.</p></li>
+<li><p><strong>Basis Smoothness and Normalization:</strong> Panel 1
+shows localized periodic Gaussian kernels <span class="math inline">\(\Phi_j(m)\)</span> evaluated continuously over the
+<span class="math inline">\(m \in [1, 12]\)</span> domain. Panel 2
+illustrates the individual feature effects <span class="math inline">\(\hat{\beta}_j \Phi_j(m)\)</span>. Panel 3 confirms
+that the reconstructed log-seasonal effect <span class="math inline">\(\hat{s}(m)\)</span> achieves zero-mean annual
+normalization with smooth, differentiable phase transitions.</p></li>
+</ul>
+<p><strong>Electricity Sector Group Features (1–4a)</strong></p>
+<p>The electricity series—comprising Residential, Commercial,
+Industrial, and Total Electricity—share a distinct, synchronised
+<strong>summer-peaking phase structure</strong>.</p>
+<ul>
+<li><p><strong>Peak Phase Alignment:</strong> The log-seasonal effect
+<span class="math inline">\(\hat{s}(m)\)</span> consistently achieves
+its global maximum during months 7–8 (July–August) and its minimum
+during months 1–2 (January–February), reflecting summer space-cooling
+and refrigeration loads precisely.</p></li>
+<li><p><strong>Sectoral Amplitude and Dominance:</strong></p>
+<ul>
+<li><p><strong>Residential Electricity:</strong> Exhibits the largest
+seasonal amplitude (<span class="math inline">\(\Delta \hat{s}(m)
+\approx 0.65\)</span> log-units) and extreme basis concentration, where
+a single summer-centered wavelet commands over 70% of total coefficient
+weight.</p></li>
+<li><p><strong>Commercial and Industrial Electricity:</strong> Display
+broader seasonal curves with lower peak-to-trough amplitudes (<span class="math inline">\(\Delta \hat{s}(m) \approx 0.30\)</span>–<span class="math inline">\(0.40\)</span>), requiring two balanced wavelets to
+accommodate prolonged elevated consumption spanning late spring through
+early autumn.</p></li>
+</ul></li>
+</ul>
+<p><strong>Town Gas Sector Group Features (5–8a)</strong></p>
+<p>The Town Gas sector—spanning Residential, Commercial, Industrial, and
+Total Gas—exhibits an <strong>anti-cyclical winter-peaking phase
+structure</strong> relative to electricity.</p>
+<ul>
+<li><p><strong>Peak Phase Alignment:</strong> The reconstructed seasonal
+signal <span class="math inline">\(\hat{s}(m)\)</span> peaks during
+months 1–2 (January–February) and reaches a deep trough in months 8–10
+(August–October), driven by water heating and seasonal thermal
+demand.</p></li>
+<li><p><strong>Sectoral Amplitude and Variance:</strong></p>
+<ul>
+<li><p><strong>Residential Town Gas:</strong> Shows strong anti-cyclical
+sensitivity with a seasonal range of <span class="math inline">\(\Delta
+\hat{s}(m) \approx 0.45\)</span>, dominated by winter-focused wavelet
+kernels.</p></li>
+<li><p><strong>Commercial Town Gas:</strong> Features a moderate winter
+peak (<span class="math inline">\(\Delta \hat{s}(m) \approx
+0.25\)</span>) driven by commercial catering and water heating.</p></li>
+<li><p><strong>Industrial Town Gas:</strong> Demonstrates minimal
+intra-annual variation (<span class="math inline">\(\Delta \hat{s}(m)
+&lt; 0.08\)</span>), where basis coefficients are near-uniformly
+distributed across ranks, reflecting steady, baseline manufacturing
+consumption invariant to weather fluctuations.</p></li>
+</ul></li>
+</ul>
+</div>
+<div id="non-linear-trend-general-and-grouped-features" class="section level2" number="4.2">
+<h2><span class="header-section-number">4.2</span> Non-linear trend
+general and grouped features</h2>
+<p><strong>General Structural Features</strong></p>
+<p>The local linear kernel trend estimates <span class="math inline">\(m(t)\)</span> capture non-linear macroeconomic
+transitions across energy sectors. All series exhibit rapid multi-decade
+expansion during initial economic growth (1979–2000), transitioning into
+saturation plateaus, structural breaks, or post-2020 pandemic shock
+recoveries.</p>
+<p><strong>Electricity Sector Group Features</strong></p>
+<ul>
+<li><p><strong>Sustained Growth with Saturation:</strong> Residential,
+Commercial, and Total Electricity show strong long-term upward
+trajectories with highly significant positive multiplicative
+coefficients (<span class="math inline">\(t &gt; 10\)</span>). Steep
+linear growth from 1979 to 2000 transitions to a sub-linear plateau
+post-2005, followed by a slight post-2020 uptick.</p></li>
+<li><p><strong>Industrial Structural Break:</strong> Industrial
+Electricity diverges completely from the group, exhibiting a severe
+uni-modal pattern. Consumption peaked in 1989 (~2,000 units) before
+undergoing continuous long-term decline due to Industrial
+miniaturization, stabilizing near a floor post-2009 (<span class="math inline">\(t = 1.630, p &gt; 0.05\)</span>).</p></li>
+</ul>
+<p><strong>Town Gas Sector Group Features</strong></p>
+<ul>
+<li><p><strong>Energy Mode conversion:</strong> Residential, Commercial,
+and Total Town Gas exhibit S-curve dynamics, expanding until ~2000–2003
+before hitting market saturation. Overall long-term linear trend tests
+indicate slight negative drift (e.g., Total Town Gas coefficient = <span class="math inline">\(0.9897/\text{yr}, t = -33.172\)</span>).
+Commercial Gas displays a sharp pandemic-induced dip around 2020 with
+partial subsequent recovery.</p></li>
+<li><p><strong>Industrial Step Shift:</strong> Industrial Town Gas acts
+as an anomaly, maintaining low baseline consumption until experiencing a
+sharp, structural step-up between 2011 and 2014 (~140 units), where it
+remains plateaued.</p></li>
+</ul>
+</div>
+<div id="model-analysis-of-electricity-town-gas-residual" class="section level2" number="4.3">
+<h2><span class="header-section-number">4.3</span> Model Analysis of
+Electricity &amp; Town Gas Residual</h2>
+<div id="goodness-of-fit-and-explanatory-power-r2" class="section level3" number="4.3.1">
+<h3><span class="header-section-number">4.3.1</span> Goodness-of-Fit and
+Explanatory Power (<span class="math inline">\(R^2\)</span>)</h3>
+<p>Both Electricity and Town Gas consumption models demonstrate strong
+explanatory power, exceeding <span class="math inline">\(R^2 \ge
+0.974\)</span> across all sector-variant combinations. Aggregated
+macro-level series—specifically Total Electricity (<span class="math inline">\(R^2 \ge 0.9928\)</span>) and Total Town Gas (<span class="math inline">\(R^2 \ge 0.9946\)</span>)—attain higher overall fit
+compared to individual sub-sectors. This superiority stems from noise
+cancellation across sectoral micro-variations when aggregating
+demand.</p>
+<p>Commercial sectors in both utility types display fit parameters
+exceeding <span class="math inline">\(R^2 = 0.993\)</span>, reflecting
+stable, service-driven baseline demand schedules in Hong Kong.
+Residential Town Gas (<span class="math inline">\(R^2 = 0.9896 \to
+0.9943\)</span>) exhibits higher total variance explained than
+Residential Electricity (<span class="math inline">\(R^2 = 0.9788 \to
+0.9821\)</span>), driven by the pronounced, highly deterministic
+seasonal temperature dependence of gas consumption for water heating and
+space heating during winter months.</p>
+</div>
+<div id="normality-and-residual-density-distributions" class="section level3" number="4.3.2">
+<h3><span class="header-section-number">4.3.2</span> Normality and
+Residual Density Distributions</h3>
+<p>Evaluating log-residuals <span class="math inline">\(e_t = \ln Y_t -
+\hat{\ln Y}_t\)</span> under outliner-trimmed Gaussian density
+estimations highlights key structural differences between the two energy
+vectors:</p>
+<ul>
+<li><p><strong>Residential &amp; Industrial Town Gas:</strong> Retain
+high statistical consistency with a Gaussian error distribution <span class="math inline">\(\mathcal{N}(0, \sigma^2)\)</span>. Under
+<code>SARIMA_6</code>, Residential Town Gas yields <span class="math inline">\(W = 0.9961, p = 0.1944\)</span>, while Industrial
+Town Gas yields <span class="math inline">\(W = 0.9965, p =
+0.2935\)</span>, fully failing to reject the null hypothesis of residual
+normality at the <span class="math inline">\(\alpha = 0.05\)</span>
+level.</p></li>
+<li><p><strong>Commercial &amp; Total Town Gas:</strong> Reject Gaussian
+normality (<span class="math inline">\(p &lt; 0.05\)</span> across both
+variants) despite high Shapiro-Wilk test statistics (<span class="math inline">\(W &gt; 0.992\)</span>). This non-Gaussian behavior
+is driven by negative tail asymmetry, resulting from exogenous
+operational shocks (e.g., severe restaurant closures and commercial
+restrictions during the 2020–2022 pandemic period). Trimming excludes 17
+to 29 tail observations (3.1%–5.1% of data).</p></li>
+<li><p><strong>Electricity System Contrast:</strong> Electricity
+residuals exhibit superior overall normality in Residential (<span class="math inline">\(p = 0.3604\)</span>) and Total sectors (<span class="math inline">\(p = 0.5505\)</span>). However, Industrial
+Electricity rejects normality (<span class="math inline">\(W = 0.9941, p
+= 0.0288\)</span>), reflecting industrial restructuring shocks rather
+than short-term service disruptions.</p></li>
+</ul>
+</div>
+<div id="temporal-scatter-variance-stability-and-structural-shocks" class="section level3" number="4.3.3">
+<h3><span class="header-section-number">4.3.3</span> Temporal Scatter,
+Variance Stability, and Structural Shocks</h3>
+<p>The residual timeline plots covering 1979–2026 confirm zero-mean
+expectation <span class="math inline">\(\mathbb{E}[e_t] \approx
+0\)</span> across all sector-model permutations for both utilities:</p>
+<ul>
+<li><p><strong>Homoscedasticity Bounds:</strong> Total Town Gas
+residuals display tight, bounded dispersion within <span class="math inline">\([-0.10, 0.10]\)</span>, matching the variance
+stability observed in Total Electricity. Commercial Town Gas maintains a
+baseline bound of <span class="math inline">\([-0.10, 0.10]\)</span>
+prior to 2019, after which variance expands asymmetrically downward,
+reaching extreme log-residual deviations near <span class="math inline">\(-0.40\)</span>.</p></li>
+<li><p><strong>Structural Anomalies:</strong> Industrial Town Gas
+exhibits extreme, isolated residual spikes post-2015, with downward
+deviations exceeding <span class="math inline">\(-0.50\)</span> around
+2020–2022. Unlike Electricity, where residential cooling load offsets
+commercial drops during societal disruptions, Town Gas lacks an
+equivalent residential offset during service suspensions, creating
+unilateral negative residual shocks in commercial and industrial
+timelines.</p></li>
+</ul>
+</div>
+<div id="autocorrelation-structure-and-residual-pre-whitening" class="section level3" number="4.3.4">
+<h3><span class="header-section-number">4.3.4</span> Autocorrelation
+Structure and Residual Pre-Whitening</h3>
+<p>The primary diagnostic divergence across both utilities manifests in
+residual autocorrelation structures:</p>
+<ul>
+<li><p><strong>Baseline Nonparametric Models:</strong> Suffer from
+non-modeling deterministic and stochastic seasonal memory. Residential
+Town Gas Base exhibits massive 12-month wave structures with peak
+autocorrelation <span class="math inline">\(\text{ACF}(12) \approx
+0.70\)</span> and an elevated Ljung-Box statistic of <span class="math inline">\(Q = 928.76\)</span>. Total Town Gas Base
+demonstrates similar residual correlation (<span class="math inline">\(Q
+= 798.15, \text{ACF}(12) \approx 0.75\)</span>). This behavior mirrors
+Electricity Base models (<span class="math inline">\(Q \in [147.49,
+354.63]\)</span>), confirming that kernel trend-seasonal extraction
+leaves significant serial dependence in the residual series.</p></li>
+<li><p><strong>SARIMA(6) Error Refinement:</strong> Functions as an
+effective pre-whitening filter. For Industrial Town Gas, adding SARIMA
+drops the Ljung-Box statistic from <span class="math inline">\(Q =
+83.57\)</span> to <span class="math inline">\(Q = 21.26\)</span> (<span class="math inline">\(p = 0.0467\)</span>), bringing higher-order
+autocorrelation coefficients within the asymptotic 95% confidence bounds
+(<span class="math inline">\(\pm 1.96/\sqrt{N}\)</span>). Across Total
+and Residential Town Gas, <span class="math inline">\(Q\)</span>-statistics decline by approximately
+<span class="math inline">\(87\text{--}91\%\)</span> (<span class="math inline">\(928.76 \to 77.79\)</span> and <span class="math inline">\(798.15 \to 101.45\)</span>), successfully removing
+high-order linear stochastic dependencies but still, not a satisfactory
+result to either passing the Ljung-Box test or presenting clear noise
+background for ACF.</p></li>
+</ul>
+</div>
+<div id="mechanics-and-theoretical-effects-of-baseline-vs.-sarima-models" class="section level3" number="4.3.5">
+<h3><span class="header-section-number">4.3.5</span> Mechanics and
+Theoretical Effects of Baseline vs. SARIMA Models</h3>
+<p>The deterministic baseline architecture decomposes energy series
+<span class="math inline">\(Y_t\)</span> in log-space via kernel
+smoothing to filter long-term non-linear trends <span class="math inline">\(\mu(t)\)</span> and periodic seasonal components
+<span class="math inline">\(s(t)\)</span>. While this nonparametric
+filter extracts major macro-level trajectories (<span class="math inline">\(R^2 &gt; 0.97\)</span>), it treats residual errors
+<span class="math inline">\(\eta_t = \ln Y_t - \mu(t) - s(t)\)</span> as
+an uncorrected stochastic sequence. Consequently, unobserved short-term
+thermal inertia, calendar effects, and macroeconomic persistence remain
+trapped in <span class="math inline">\(\eta_t\)</span>, causing strong
+autocorrelation spikes at seasonal lags (<span class="math inline">\(\text{ACF}(12) &gt; 0.70\)</span>) and inflated
+Ljung-Box statistics (<span class="math inline">\(Q &gt;
+900\)</span>).</p>
+<p>Integrating a multiplicative SARIMA <span class="math display">\[(p,d,q) \times (P,D,Q)_s\]</span> architecture
+onto the baseline residuals re-models the error term as a stationary
+stochastic process:</p>
+<p><span class="math display">\[\phi(B)\Phi(B^s)(1-B)^d(1-B^s)^D \eta_t
+= \theta(B)\Theta(B^s) \varepsilon_t\]</span></p>
+<p>where <span class="math inline">\(\varepsilon_t \sim \text{WN}(0,
+\sigma^2)\)</span> represents pure white noise.</p>
+<p>The primary theoretical effect of this hybrid formulation is
+structural pre-whitening. By absorbing remaining linear dependence into
+auto-regressive (<span class="math inline">\(\phi, \Phi\)</span>) and
+moving-average (<span class="math inline">\(\theta, \Theta\)</span>)
+polynomials, the SARIMA model attenuates <span class="math inline">\(Q\)</span>-statistics across Electricity and Town
+Gas sectors by an order of magnitude. This elimination of serial
+correlation prevents underestimation of standard errors, removes
+persistent bias in multi-step forecast variance, and elevates overall
+explanatory power (<span class="math inline">\(R^2\)</span>) across all
+sectors.</p>
+<hr />
+</div>
+</div>
+</div>
+<div id="model-limitations" class="section level1" number="5">
+<h1><span class="header-section-number">5</span> Model Limitations</h1>
 <p>Despite the flexibility of this non-parametric structural
 decomposition framework, several structural and theoretical boundaries
 can lead to fitting degradation or model failure:</p>
@@ -1968,11 +2240,11 @@ events.</p></li>
 </ol>
 <hr />
 </div>
-<div id="trend-remodeling-and-predictive-forecasting" class="section level1" number="5">
-<h1><span class="header-section-number">5</span> 5. Trend Remodeling and
+<div id="trend-remodeling-and-predictive-forecasting" class="section level1" number="6">
+<h1><span class="header-section-number">6</span> Trend Remodeling and
 Predictive Forecasting</h1>
-<div id="holts-linear-exponential-smoothing-for-non-parametric-trend-extrapolation" class="section level2" number="5.1">
-<h2><span class="header-section-number">5.1</span> Holt’s Linear
+<div id="holts-linear-exponential-smoothing-for-non-parametric-trend-extrapolation" class="section level2" number="6.1">
+<h2><span class="header-section-number">6.1</span> Holt’s Linear
 Exponential Smoothing for Non-Parametric Trend Extrapolation</h2>
 <p>Local linear kernel smoothers <span class="math inline">\(\hat{m}(t)
 = \mathbf{L}_t \mathbf{y}^{\text{deseason}}\)</span> are non-parametric
@@ -2000,9 +2272,9 @@ extrapolation for the macro-trend is given by:</p>
 b_N\]</span></p>
 <hr />
 </div>
-<div id="analytic-predictive-variance-decomposition-lognormal-quantile-bounds" class="section level2" number="5.2">
-<h2><span class="header-section-number">5.2</span> Analytic Predictive
-Variance Decomposition &amp; Lognormal Quantile Bounds</h2>
+<div id="analytic-predictive-variance-decomposition-log-normal-quantile-bounds" class="section level2" number="6.2">
+<h2><span class="header-section-number">6.2</span> Analytic Predictive
+Variance Decomposition &amp; Log-normal Quantile Bounds</h2>
 <p>For a forecast horizon <span class="math inline">\(h \in \{1, \dots,
 Period\}\)</span>, the point prediction on the natural logarithmic scale
 is:</p>
@@ -2037,10 +2309,10 @@ Derived directly from Holt state-space innovation variance:</li>
 </ol>
 <p><span class="math display">\[\sigma_\varepsilon^2 =
 \frac{\text{RSS}}{N - k_{\text{eff}}}\]</span></p>
-<div id="lognormal-transformation-to-original-scale" class="section level3" number="5.2.1">
-<h3><span class="header-section-number">5.2.1</span> Lognormal
+<div id="log-normal-transformation-to-original-scale" class="section level3" number="6.2.1">
+<h3><span class="header-section-number">6.2.1</span> Log-normal
 Transformation to Original Scale</h3>
-<p>Because <span class="math inline">\(y_t = \ln(Y_t)\)</span>, <span class="math inline">\(Y_t = \exp(y_t)\)</span> follows a Lognormal
+<p>Because <span class="math inline">\(y_t = \ln(Y_t)\)</span>, <span class="math inline">\(Y_t = \exp(y_t)\)</span> follows a Log-normal
 distribution. Applying the moment-generating function expectation
 formula <span class="math inline">\(\mathbb{E}[e^X] = \exp\left(\mu +
 \frac{1}{2}\sigma^2\right)\)</span>, the unbiased point expectation on
@@ -2061,8 +2333,8 @@ quantile interval bounds on the original scale are constructed as:</p>
 <hr />
 </div>
 </div>
-<div id="forecasting-result-for-hong-kong-energy" class="section level2" number="5.3">
-<h2><span class="header-section-number">5.3</span> Forecasting Result
+<div id="forecasting-result-for-hong-kong-energy" class="section level2" number="6.3">
+<h2><span class="header-section-number">6.3</span> Forecasting Result
 for Hong Kong Energy</h2>
 <div class="sourceCode" id="cb66"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb66-1"><a href="#cb66-1" tabindex="-1"></a><span class="fu">cat</span>(<span class="st">&quot;</span><span class="sc">\n</span><span class="st">==================================================================</span><span class="sc">\n</span><span class="st">&quot;</span>)</span></code></pre></div>
 <pre><code>## 
@@ -2131,6 +2403,11 @@ for Hong Kong Energy</h2>
 ## Removed 12 rows containing missing values or values outside the scale range
 ## (`geom_line()`).</code></pre>
 <p><img role="img" aria-label src="data:image/png;base64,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" alt width="864" /></p>
+<p>We can clearly see, most models are not good at predicting the peak
+of a period and easily lost the track, but we still provide a 95% C.I.
+from pointwise error. This highlight the structural disadvantage of the
+basis function over-smooth the peak, or a small K cannot capture the
+seasonal peak fully across the whole data.</p>
 </div>
 </div>
 
